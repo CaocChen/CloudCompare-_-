@@ -1,0 +1,5 @@
+<RCC>
+    <qresource prefix="/CC/plugin/qPcdIOPlugin">
+        <file>info.json</file>
+    </qresource>
+</RCC>

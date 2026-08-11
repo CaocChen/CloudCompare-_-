@@ -1,0 +1,22 @@
+# ---- 本地工具/配置（不入库） ----
+.reasonix/
+reasonix.toml
+
+# ---- 便携版构建产物（172MB 二进制，不入库；需分发时另行压缩） ----
+CloudCompare-portable/
+
+# ---- 通用构建产物 ----
+*.dll
+*.exe
+*.pdb
+*.lib
+*.exp
+*.ilk
+*.obj
+*.o
+*.log
+
+# ---- Python / Node ----
+__pycache__/
+*.pyc
+node_modules/

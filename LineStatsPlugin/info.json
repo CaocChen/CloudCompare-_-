@@ -1,0 +1,26 @@
+{
+	"type" : "Standard",
+	"core" : true,
+	"name" : "直线统计",
+	"description": "在点云上手动点击两点绘制线段，统计线段容差半径内所有点的 x/y/z 极差与平均值，并可将命中点坐标导出为 CSV 文件。",
+	"authors" : [
+		{
+			"name": "PointCloud Processing Project"
+		}
+	],
+	"maintainers" : [
+		{
+			"name": "PointCloud Processing Project"
+		}
+	],
+	"license" : "GPL v2+",
+	"tags" : [
+		"statistics",
+		"line",
+		"range",
+		"mean",
+		"export",
+		"csv"
+	],
+	"version" : "1.1.0"
+}

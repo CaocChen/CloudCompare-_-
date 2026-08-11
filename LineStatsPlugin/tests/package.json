@@ -1,0 +1,9 @@
+{
+  "name": "linestats-reference-check",
+  "version": "1.0.0",
+  "private": true,
+  "description": "LineStats 核心算法的 JS/Python 独立参考实现交叉验证（C++ 不可编译环境下的替代验证）",
+  "scripts": {
+    "test": "node reference_check.mjs && python reference_check.py"
+  }
+}

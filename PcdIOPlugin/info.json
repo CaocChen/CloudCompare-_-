@@ -1,0 +1,23 @@
+{
+	"type" : "I/O",
+	"core" : true,
+	"name" : "PCD 点云导入",
+	"description": "读取 PCL 的 PCD 点云文件（支持 DATA ascii / binary / binary_compressed），将 x/y/z 作为坐标、rgb/rgba 作为颜色、其余数值字段作为标量场导入。",
+	"authors" : [
+		{
+			"name": "PointCloud Processing Project"
+		}
+	],
+	"maintainers" : [
+		{
+			"name": "PointCloud Processing Project"
+		}
+	],
+	"license" : "GPL v2+",
+	"tags" : [
+		"pcd",
+		"import",
+		"point cloud"
+	],
+	"version" : "1.0.0"
+}
